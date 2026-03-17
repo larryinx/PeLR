@@ -1,0 +1,10 @@
+name: no_halt_4_tool
+enable_halt: false
+halt_max_steps: 4
+eval_mode: tool
+batch_size: 256
+eval_datasets:
+  - ./datasets/gsm8k.json
+  - ./datasets/gsm-hard.json
+  - ./datasets/MultiArith.json
+  - ./datasets/SVAMP.json
